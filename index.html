@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAIN AI Projects</title>
+<meta name="description" content="A student team from MAIN, Maastricht's AI & Tech Network. We build AI assistants and automations inside the tools your team already uses, and hand them over.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<p class="demo-bar">Demo site for the MAIN AI Projects team. Not live yet: some texts are drafts and the contact form sends nothing.</p>
+
+<header class="nav" id="top">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="MAIN AI Projects, back to top">
+      <span class="brand-word">MAIN</span>
+      <span class="brand-sub">AI Projects</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav id="nav-links" class="nav-links" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#process">How we work</a>
+      <a href="#work">Work</a>
+      <a href="#team">Team</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-outline" href="#contact">Book an intro session</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-inner">
+    <p class="hero-kicker display">Maastricht's AI implementation team</p>
+    <h1 id="hero-title" class="display hero-title">
+      <span>AI your team</span>
+      <span class="hero-accent">actually uses.</span>
+    </h1>
+    <p class="hero-lede">We are a student team from MAIN, Maastricht's AI &amp; Tech Network. We build assistants and automations inside the tools you already have, from Microsoft 365 to ChatGPT, and hand them over so your team can run them.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="#contact">Book a free intro session</a>
+      <a class="btn btn-glass js-brochure" href="assets/brochure/brochure.pdf" target="_blank" rel="noopener">Download our brochure</a>
+    </div>
+
+    <figure class="flow" aria-label="Your files go into an AI assistant, which gives answers your team checks and approves">
+      <svg viewBox="0 0 960 200" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="flowLine" x1="0" x2="1">
+            <stop offset="0" stop-color="#a78bfa" stop-opacity=".15"/>
+            <stop offset=".5" stop-color="#7a6cff" stop-opacity=".9"/>
+            <stop offset="1" stop-color="#a78bfa" stop-opacity=".15"/>
+          </linearGradient>
+          <radialGradient id="coreGlow" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#7a6cff" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#7a6cff" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <!-- files -->
+        <g class="files">
+          <rect x="60" y="62" width="92" height="116" rx="8" transform="rotate(-9 106 120)"/>
+          <rect x="92" y="54" width="92" height="116" rx="8" transform="rotate(5 138 112)"/>
+          <rect x="120" y="66" width="92" height="116" rx="8"/>
+          <line x1="136" y1="92" x2="196" y2="92"/><line x1="136" y1="108" x2="186" y2="108"/>
+          <line x1="136" y1="124" x2="196" y2="124"/><line x1="136" y1="140" x2="172" y2="140"/>
+        </g>
+        <!-- paths -->
+        <path class="wire" d="M226 124 C 300 124, 330 116, 400 116"/>
+        <path class="wire" d="M560 116 C 630 116, 660 124, 734 124"/>
+        <circle class="pulse p1" r="4" cx="0" cy="0"><animateMotion dur="2.6s" repeatCount="indefinite" path="M226 124 C 300 124, 330 116, 400 116"/></circle>
+        <circle class="pulse p2" r="4" cx="0" cy="0"><animateMotion dur="2.6s" repeatCount="indefinite" path="M560 116 C 630 116, 660 124, 734 124"/></circle>
+        <!-- assistant -->
+        <circle cx="480" cy="116" r="104" fill="url(#coreGlow)"/>
+        <rect class="core" x="410" y="46" width="140" height="140" rx="28"/>
+        <path class="spark" d="M480 78 L489 106 L517 116 L489 126 L480 154 L471 126 L443 116 L471 106 Z"/>
+        <!-- answers -->
+        <g class="answers">
+          <rect x="748" y="52" width="160" height="40" rx="8"/>
+          <rect x="748" y="100" width="160" height="40" rx="8"/>
+          <rect x="748" y="148" width="160" height="40" rx="8"/>
+          <path d="M764 72 l6 6 l12 -12"/><path d="M764 120 l6 6 l12 -12"/><path d="M764 168 l6 6 l12 -12"/>
+          <line x1="794" y1="72" x2="884" y2="72"/><line x1="794" y1="120" x2="870" y2="120"/><line x1="794" y1="168" x2="878" y2="168"/>
+        </g>
+      </svg>
+      <figcaption class="flow-caps">
+        <span>Your documents</span>
+        <span>An assistant built for you</span>
+        <span>Answers your team approves</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="stats">
+    <div class="stats-inner">
+      <div class="stat"><strong>650+</strong><span>students in the MAIN network</span></div>
+      <div class="stat"><strong>3</strong><span>workstreams in our current enterprise project</span></div>
+      <div class="stat"><strong>1–2 weeks</strong><span>between feedback rounds</span></div>
+      <div class="stat stat-partner"><span class="um">UM</span><span>Maastricht University is MAIN's university partner</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="band" id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <p class="label">What we do</p>
+    <h2 id="services-title" class="display h2">Three ways we work with you</h2>
+    <div class="cards three">
+      <article class="card">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h10"/><circle cx="19" cy="19" r="2"/></svg>
+        <h3>Build</h3>
+        <p class="card-lede">Knowledge bases and AI assistants</p>
+        <p>We turn scattered documents into one knowledge base your team can search and trust, with an assistant that keeps it tidy.</p>
+        <ul class="ticks">
+          <li>Knowledge base in SharePoint or your own workspace</li>
+          <li>Assistant that fills in metadata and flags duplicates or outdated versions</li>
+          <li>Q&amp;A agent for standard questions</li>
+        </ul>
+      </article>
+      <article class="card">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4l6 6-10 10H4v-6z"/><path d="M12 6l6 6"/></svg>
+        <h3>Implement</h3>
+        <p class="card-lede">Use cases in daily work</p>
+        <p>We pick concrete use cases with you and build them until they run in your team's day-to-day work.</p>
+        <ul class="ticks">
+          <li>Use cases chosen from your own list</li>
+          <li>Scope, tools and licences agreed before we build</li>
+          <li>A working version every one to two weeks</li>
+        </ul>
+      </article>
+      <article class="card">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2.5 20c.6-3.6 2.8-5.5 5.5-5.5s4.9 1.9 5.5 5.5M14 15.2c.9-.5 1.9-.7 3-.7 2.4 0 4 1.7 4.5 5"/></svg>
+        <h3>Enable</h3>
+        <p class="card-lede">Builders Sessions</p>
+        <p>Hands-on sessions of 45 to 60 minutes. Your colleagues bring their own questions and build the answer with us, in the tools they already use.</p>
+        <ul class="ticks">
+          <li>Example: a scheduled morning briefing in Copilot</li>
+          <li>Example: their own classification agent in 30 minutes</li>
+          <li>Recurring questions collected for the whole team</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="band band-tint" id="process" aria-labelledby="process-title">
+  <div class="wrap">
+    <p class="label">How we work</p>
+    <h2 id="process-title" class="display h2">From first call to handover</h2>
+    <ol class="steps">
+      <li><span class="step-n">1</span><h3>Free intro session</h3><p>60 minutes. We learn how your team works and where the time goes.</p></li>
+      <li><span class="step-n">2</span><h3>Scope</h3><p>We choose one to three use cases and agree tools, licences and data rules before building.</p></li>
+      <li><span class="step-n">3</span><h3>Build in short cycles</h3><p>A working version every one to two weeks, with your feedback each time.</p></li>
+      <li><span class="step-n">4</span><h3>Handover</h3><p>Short documentation and training, so your team can run and extend it without us.</p></li>
+      <li><span class="step-n">5</span><h3>Decide on scaling</h3><p>We review the results together and decide what to roll out next.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- WORK: BROCHURE + CASES -->
+<section class="band" id="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <p class="label">Work</p>
+    <h2 id="work-title" class="display h2">What we have built</h2>
+
+    <div class="brochure">
+      <div class="brochure-cover" aria-hidden="true">
+        <span class="cover-word display">MAIN</span>
+        <span class="cover-title display">AI Projects<br>Portfolio</span>
+        <span class="cover-year">2026</span>
+      </div>
+      <div class="brochure-text">
+        <h3>Our brochure</h3>
+        <p>Every project we have done, in one file: the problem, what we built, the tools and the result. Read it here or take it to your next meeting.</p>
+        <div class="brochure-actions">
+          <a class="btn btn-primary js-brochure" href="assets/brochure/brochure.pdf" target="_blank" rel="noopener">Download the brochure (PDF)</a>
+          <p class="brochure-missing" hidden>The brochure is being finished. Ask us for a copy in the meantime.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cards three cases">
+      <article class="card case">
+        <p class="case-client">HR department of a large telecom company</p>
+        <h3>Knowledge base with an AI maintenance assistant</h3>
+        <dl>
+          <dt>Problem</dt><dd>Pensions and benefits knowledge spread over many files, with standard questions taking up experts' time.</dd>
+          <dt>What we build</dt><dd>One quality-checked knowledge base in SharePoint. An assistant fills in metadata and flags duplicates and outdated versions; product managers keep the final approval.</dd>
+          <dt>Tools</dt><dd>SharePoint, Microsoft 365 Copilot, Power Automate</dd>
+        </dl>
+        <p class="status">In progress, handover on 18 December 2026</p>
+      </article>
+      <article class="card case">
+        <p class="case-client">HR department of a large telecom company</p>
+        <h3>Builders Sessions for the HR team</h3>
+        <dl>
+          <dt>Problem</dt><dd>Staff had AI tools but no time to work out what to do with them.</dd>
+          <dt>What we run</dt><dd>Sessions every two weeks where colleagues build with us, for example their own document classification agent in 30 minutes.</dd>
+          <dt>Tools</dt><dd>ChatGPT agents, Microsoft 365 Copilot</dd>
+        </dl>
+        <p class="status">Running every two weeks</p>
+      </article>
+      <article class="card case case-empty">
+        <h3>More case studies follow</h3>
+        <p>We publish a project only with the client's OK. Want to know what we could build for your team?</p>
+        <a class="btn btn-outline" href="#contact">Tell us about your project</a>
+      </article>
+    </div>
+    <p class="note">Client names are left out until each client agrees. Project details come from our AI@HRM project plan.</p>
+  </div>
+</section>
+
+<!-- TOOLS + TRUST -->
+<section class="band band-tint" id="trust" aria-labelledby="trust-title">
+  <div class="wrap split">
+    <div>
+      <p class="label">Tools</p>
+      <h2 class="display h2">We build in what you already pay for</h2>
+      <ul class="chips">
+        <li>Microsoft 365 Copilot</li>
+        <li>SharePoint</li>
+        <li>Power Automate</li>
+        <li>ChatGPT agents</li>
+      </ul>
+      <p class="muted">No new platform to buy or maintain. If a licence is missing, we say so during scoping, before we build.</p>
+    </div>
+    <div>
+      <p class="label">Data and trust</p>
+      <h2 id="trust-title" class="display h2">Your data, your decisions</h2>
+      <ul class="trust">
+        <li><h3>Inside your own workspace</h3><p>We build in your Microsoft 365 or ChatGPT workspace, not on our own servers.</p></li>
+        <li><h3>Only documents you clear</h3><p>We agree up front which documents may be used with AI, and stick to it.</p></li>
+        <li><h3>People approve, AI suggests</h3><p>Every assistant we build leaves the final decision with your team.</p></li>
+        <li><h3>AI skills for your staff</h3><p>Builders Sessions help build the AI literacy the EU AI Act asks employers to ensure.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="band" id="team" aria-labelledby="team-title">
+  <div class="wrap">
+    <p class="label">Team</p>
+    <h2 id="team-title" class="display h2">The people who build it</h2>
+    <p class="muted center">Students from Maastricht University, part of MAIN.</p>
+    <ul class="team">
+      <li><span class="avatar">PR</span><strong>Paul Romankiewicz</strong><span>Lead AI Projects</span></li>
+      <li><span class="avatar">CK</span><strong>Camillo Kohorst</strong><span>Project lead</span></li>
+      <li><span class="avatar">MB</span><strong>Moritz Brand</strong><span>AI &amp; Automation Engineer</span></li>
+      <li><span class="avatar">LZ</span><strong>Leandro Zienda Iglesias</strong><span>AI &amp; Automation Engineer</span></li>
+      <li><span class="avatar">IB</span><strong>Ivan Bor</strong><span>AI &amp; Automation Engineer</span></li>
+      <li><span class="avatar">MT</span><strong>Milan Toth</strong><span>AI &amp; Automation Engineer</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="band band-tint" id="faq" aria-labelledby="faq-title">
+  <div class="wrap narrow">
+    <p class="label">FAQ</p>
+    <h2 id="faq-title" class="display h2">Questions companies ask us</h2>
+    <details>
+      <summary>What does a project cost?</summary>
+      <p>The intro session is free. After scoping you get a proposal with the scope, timeline and price, so you know what you get before we start.</p>
+    </details>
+    <details>
+      <summary>How long does a project take?</summary>
+      <p>Our current enterprise project runs about nine weeks from kickoff to handover. Smaller use cases can be done in a few weeks.</p>
+    </details>
+    <details>
+      <summary>What do you need from us?</summary>
+      <p>One contact person, access to the tools and licences we build in, sample documents you have cleared for AI use, and 15 to 20 real test questions.</p>
+    </details>
+    <details>
+      <summary>You are students. Can you deliver?</summary>
+      <p>Yes. We work in short cycles, so you see a working version every one to two weeks and can steer early. You also get documentation, so nothing depends on us staying around.</p>
+    </details>
+    <details>
+      <summary>Who owns what you build?</summary>
+      <p>You do. It runs in your own workspace, and we hand over everything your team needs to keep it running and develop it further.</p>
+    </details>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="band contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap split">
+    <div>
+      <p class="label">Contact</p>
+      <h2 id="contact-title" class="display h2">Book a free intro session</h2>
+      <p>Sixty minutes, no commitment. Tell us where your team loses time and we will tell you honestly whether AI can help.</p>
+      <p class="muted">Prefer email? Write to <strong>info@mainmaastricht.com</strong> and mention AI Projects.</p>
+    </div>
+    <form class="form" id="contact-form" novalidate>
+      <label for="f-name">Name</label>
+      <input id="f-name" name="name" autocomplete="name" required>
+      <label for="f-email">Work email</label>
+      <input id="f-email" name="email" type="email" autocomplete="email" required>
+      <label for="f-org">Organisation</label>
+      <input id="f-org" name="organisation" autocomplete="organization">
+      <label for="f-topic">What is it about?</label>
+      <select id="f-topic" name="topic">
+        <option>Free intro session</option>
+        <option>A project idea</option>
+        <option>Builders Session for my team</option>
+        <option>Press or partnership</option>
+        <option>Something else</option>
+      </select>
+      <label for="f-msg">Message</label>
+      <textarea id="f-msg" name="message" rows="4" placeholder="Where does your team lose time today?"></textarea>
+      <button class="btn btn-primary" type="submit">Send request</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>
+      <a class="brand" href="#top"><span class="brand-word">MAIN</span><span class="brand-sub">AI Projects</span></a>
+      <p>An initiative of <a href="https://mainmaastricht.com/">MAIN, Maastricht's AI &amp; Tech Network</a>, a student-run community at Maastricht University.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#services">Services</a>
+      <a href="#process">How we work</a>
+      <a href="#work">Work</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="footer-small">© <span id="year">2026</span> MAIN Maastricht. Privacy notice to be added before launch.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
